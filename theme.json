@@ -1,0 +1,751 @@
+{
+  "theme_api": 1,
+  "id": "com.notanotheranime.yapfast",
+  "name": "Not Another Anime",
+  "version": "1.0.0",
+  "description": "A dark anime-inspired Yapfast port with emerald accents, a bundled night-scene wallpaper, frosted glass panes, subtle particles and configurable layouts.",
+  "authors": [
+    "puckzxz (original theme)",
+    "OpenAI (Yapfast adaptation)"
+  ],
+  "license": "CC0-1.0",
+  "based_on": "https://github.com/puckzxz/NotAnotherAnimeTheme/tree/50d1dca2f31425a0b3e722469a473a9a71e7f87a",
+  "min_yapfast": "0.5.0",
+  "variants": {
+    "dark": {
+      "base": "bonfire",
+      "colours": {
+        "rail": "#081216f2",
+        "sidebar": "#0a171be8",
+        "panel": "#0c1b20e8",
+        "chat": "#0b151ae8",
+        "stage": "#0b151ae8",
+        "raised": "#102328ed",
+        "field": "#14272aeF",
+        "sunken": "#050b0ff5",
+        "hover": "#1e3c3a9c",
+        "active": "#174c43b0",
+        "row-hover": "#163c3a85",
+        "line": "#86caba40",
+        "edge": "#020708ee",
+        "outline": "#81c4b747",
+        "outline-chat": "#81c4b72e",
+        "outline-field": "#81c4b765",
+        "text": "#edf8f3",
+        "secondary": "#c2d7ce",
+        "muted": "#90afa2",
+        "faint": "#6a897e",
+        "accent": "#43b581",
+        "accent-hover": "#3cca8a",
+        "on-accent": "#07170f",
+        "accent-soft": "#43b58138",
+        "live": "#3ecf7e",
+        "loud": "#f3bd7d",
+        "link": "#83e3c0",
+        "button-default": "#17332fe8",
+        "button-default-hover": "#225047f2",
+        "overlay": "#eefbf4",
+        "shimmer": "#ffffff12",
+        "reply-spine": "#63b896",
+        "tooltip": "#09181bf5",
+        "avatar": "#337f6a",
+        "accent-text": "#8ce8bd",
+        "selection": "#43b58155",
+        "focus-ring": "#6be0a7",
+        "scrollbar": "#62c99b99",
+        "scrollbar-track": "#06101466",
+        "scrim": "#020708b8",
+        "menu": "#102126ed",
+        "menu-line": "#8acdb344",
+        "composer": "#102126ec",
+        "placeholder": "#90afa2",
+        "mentioned": "#43b58130",
+        "mentioned-hover": "#43b58155",
+        "composer-focus": "#43b581",
+        "row-selected": "#16473eab",
+        "pill": "#43b581",
+        "toggle-off": "#29423d",
+        "knob-off": "#a6c7b8",
+        "code": "#081419f2",
+        "embed": "#0c1d21e8",
+        "members": "#0a171be8",
+        "app-badge": "#43b581",
+        "account": "#0b191de8",
+        "actions": "#102328f0",
+        "actions-hover": "#43b5813d",
+        "row-selected-text": "#edf8f3",
+        "card-button": "#06110fbd",
+        "card-button-hover": "#0c241fdc",
+        "card-button-icon": "#eafff3",
+        "mention-chip": "#8ce8bd"
+      },
+      "shape": {
+        "button": {
+          "radius": 10,
+          "border": 1,
+          "border_colour": "#b8ffe02e"
+        },
+        "field": {
+          "radius": 10,
+          "border": 1,
+          "border_colour": "#a9e5cf42"
+        },
+        "composer": {
+          "radius": 14,
+          "border": 1,
+          "border_colour": "#8fe3c047",
+          "shadow": {
+            "blur": 18,
+            "y": 4,
+            "colour": "#0000004d"
+          }
+        },
+        "card": {
+          "radius": 16,
+          "inset_top": 0,
+          "border": 1,
+          "border_colour": "#b8ffe02e",
+          "shadow": {
+            "blur": 24,
+            "y": 8,
+            "colour": "#00000066"
+          }
+        },
+        "card-button": {
+          "radius": 9,
+          "border": 1,
+          "border_colour": "#ffffff33"
+        },
+        "menu": {
+          "radius": 14,
+          "border": 1,
+          "border_colour": "#b8ffe033",
+          "shadow": {
+            "blur": 22,
+            "y": 8,
+            "colour": "#00000070"
+          }
+        },
+        "dialog": {
+          "radius": 18,
+          "border": 1,
+          "border_colour": "#b8ffe033",
+          "shadow": {
+            "blur": 28,
+            "y": 10,
+            "colour": "#00000080"
+          }
+        },
+        "chip": {
+          "radius": 999,
+          "border": 1,
+          "border_colour": "#83d9b544"
+        },
+        "toggle": {
+          "radius": 999
+        },
+        "avatar": {
+          "radius": 50
+        },
+        "actions": {
+          "radius": 12,
+          "shadow": {
+            "blur": 14,
+            "y": 5,
+            "colour": "#00000066"
+          }
+        },
+        "row": {
+          "radius": 8,
+          "inset": [
+            8,
+            1
+          ],
+          "stripe": {
+            "colour": "#ffffff06",
+            "lists": [
+              "members"
+            ]
+          }
+        },
+        "label": {
+          "radius": 8,
+          "case": "as written"
+        },
+        "header": {
+          "radius": 10,
+          "border": 1,
+          "border_colour": "#91d8be30",
+          "ground": "#0a171bd9",
+          "text": "#edf8f3"
+        },
+        "card_section": {
+          "radius": 10,
+          "bar": "#ffffff0d"
+        },
+        "call": {
+          "radius": 16,
+          "border": 1,
+          "border_colour": "#8fe3c033"
+        },
+        "stream": {
+          "radius": 12,
+          "shadow": {
+            "blur": 16,
+            "y": 6,
+            "colour": "#00000066"
+          }
+        },
+        "toast": {
+          "radius": 12,
+          "border": 1,
+          "border_colour": "#8fe3c044"
+        },
+        "picker": {
+          "radius": 16,
+          "border": 1,
+          "border_colour": "#8fe3c044"
+        },
+        "popout": {
+          "radius": 14,
+          "border": 1,
+          "border_colour": "#8fe3c044"
+        },
+        "scrollbar": {
+          "radius": 999,
+          "width": 4,
+          "hover_width": 8
+        },
+        "radii": {
+          "small": 6,
+          "medium": 10,
+          "large": 16
+        },
+        "outline_width": 1,
+        "borders": {
+          "divider": {
+            "style": "solid",
+            "gap": 4
+          },
+          "panes": {
+            "style": "solid",
+            "gap": 4
+          }
+        }
+      },
+      "type": {
+        "body": {
+          "size": 15
+        },
+        "headings": {
+          "weight": 750,
+          "letter_spacing": 0.15
+        },
+        "names": {
+          "weight": 600
+        },
+        "labels": {
+          "letter_spacing": 0.65
+        },
+        "small": {
+          "size": 13
+        },
+        "time": {
+          "size": 12,
+          "weight": 500
+        }
+      },
+      "spacing": {
+        "density": "default",
+        "message_group_gap": 14,
+        "avatar_size": 40
+      },
+      "motion": {
+        "quick": 150,
+        "popup": 180,
+        "curve": "ease-out",
+        "hover": "lift",
+        "press": "scale",
+        "open": "zoom",
+        "close": "reverse",
+        "unfocused": "slow"
+      },
+      "animations": [
+        {
+          "name": "unread breathe",
+          "slot": "unread",
+          "property": "opacity",
+          "values": [
+            1,
+            0.72,
+            1
+          ],
+          "period": 2400,
+          "easing": "ease-in-out"
+        }
+      ],
+      "art": {
+        "surfaces": {
+          "window": [
+            {
+              "image": "wallpaper.webp",
+              "fit": "cover",
+              "position": [
+                0.56,
+                0.5
+              ],
+              "opacity": 1,
+              "blur": 1,
+              "dim": 0.28
+            }
+          ],
+          "sidebar": {
+            "texture": "grain",
+            "colour": "#d9fff0",
+            "opacity": 0.025,
+            "scale": 1.4
+          },
+          "chat": {
+            "texture": "grain",
+            "colour": "#d9fff0",
+            "opacity": 0.018,
+            "scale": 1.6
+          },
+          "account": {
+            "texture": "grain",
+            "colour": "#d9fff0",
+            "opacity": 0.025
+          },
+          "popout": {
+            "texture": "grain",
+            "colour": "#d9fff0",
+            "opacity": 0.03
+          }
+        },
+        "overlays": [
+          {
+            "kind": "vignette",
+            "opacity": 0.22
+          },
+          {
+            "kind": "scanlines",
+            "size": 3,
+            "opacity": 0.025,
+            "on": "chat"
+          }
+        ],
+        "glass": {
+          "surfaces": [
+            "rail",
+            "sidebar",
+            "chat",
+            "members",
+            "account",
+            "composer",
+            "card",
+            "menu",
+            "dialog",
+            "picker",
+            "popout",
+            "profile-pane",
+            "settings",
+            "aside",
+            "actions"
+          ],
+          "blur": 22,
+          "opacity": 0.62,
+          "highlight": "#e0fff52b",
+          "inset": {
+            "blur": 8,
+            "x": 0,
+            "y": 1,
+            "colour": "#e0fff51b"
+          },
+          "gap": 4,
+          "radius": 15,
+          "rim": {
+            "colour": "#b8ffe044",
+            "width": 1
+          }
+        },
+        "text": {
+          "headings": {
+            "shadow": {
+              "blur": 2,
+              "x": 0,
+              "y": 1,
+              "colour": "#00000099"
+            }
+          },
+          "names": {
+            "glow": {
+              "colour": "#43b58138",
+              "size": 2
+            }
+          }
+        },
+        "particles": [
+          {
+            "preset": "dust",
+            "on": "ambient",
+            "colours": [
+              "#a9f5d2",
+              "#e8fff5",
+              "#f2c6df"
+            ],
+            "count": 9,
+            "rate": 0.55,
+            "size": 3,
+            "life": 6800,
+            "z": "over"
+          },
+          {
+            "preset": "sparkles",
+            "on": "message.sent",
+            "colours": [
+              "#43b581",
+              "#dffff0"
+            ],
+            "count": 8,
+            "from": "composer",
+            "z": "under"
+          }
+        ],
+        "events": {
+          "click": {
+            "effect": "ripple",
+            "colour": "#43b58166",
+            "duration": 500
+          },
+          "hover": {
+            "effect": "gloss",
+            "colour": "#a5f3d055",
+            "duration": 260
+          },
+          "select": {
+            "effect": "highlighter",
+            "colour": "#43b58155",
+            "duration": 360
+          },
+          "reaction": {
+            "effect": "stamp",
+            "colour": "#f2c6df77",
+            "duration": 500
+          }
+        },
+        "foil": {
+          "surfaces": [
+            "card",
+            "tile"
+          ],
+          "colours": [
+            "#43b581",
+            "#a9f5d2",
+            "#f2c6df"
+          ],
+          "opacity": 0.11,
+          "period": 8000
+        },
+        "transition": {
+          "kind": "fade",
+          "duration": 300
+        }
+      },
+      "window": {
+        "see_through": 18,
+        "look": "frosted",
+        "frost": 32,
+        "edges": true,
+        "grain": false,
+        "each_pane": true
+      },
+      "layout": {
+        "rail": "left",
+        "members": "right",
+        "composer": "bottom",
+        "messages": "flat",
+        "chat_avatars": true,
+        "members_style": "list",
+        "bubbles": {
+          "max_width": 78,
+          "radius": 18,
+          "padding": [
+            14,
+            8
+          ],
+          "own": "linear(180deg, #164b3c, #0c302a)",
+          "other": "#12272bdb",
+          "own_text": "#f0fff7",
+          "own_gel": {
+            "gloss": {
+              "colour": "#ffffff26",
+              "from": 0.16,
+              "to": 0.0,
+              "height": 0.38,
+              "max": 32,
+              "inset": [
+                3,
+                2
+              ]
+            },
+            "rim_light": "#b8ffe055",
+            "rim_dark": "#020a0877",
+            "glow": {
+              "colour": "#43b58130",
+              "height": 14
+            }
+          },
+          "other_gel": {
+            "rim_light": "#cfffff25",
+            "rim_dark": "#020a0870"
+          }
+        },
+        "cards": {
+          "tilt": 0,
+          "gap": 10,
+          "padding": 12,
+          "stagger": 0,
+          "tint_art": true,
+          "ground": "#0c1b20e8",
+          "shadow": {
+            "blur": 18,
+            "x": 0,
+            "y": 6,
+            "colour": "#00000066"
+          }
+        },
+        "rail_tiles": {
+          "shape": "square",
+          "width": 46,
+          "height": 46,
+          "radius": 14,
+          "gap": 8,
+          "pad": 4,
+          "tilt": 0,
+          "label": "none",
+          "hover": "lift",
+          "hover_amount": 2,
+          "hover_ms": 140,
+          "selected": {
+            "offset": [
+              0,
+              0
+            ]
+          },
+          "pill": "on",
+          "focus": "tile"
+        },
+        "channel_rows": {
+          "height": 35,
+          "gap": 2,
+          "inset": 7,
+          "separator": {
+            "colour": "#8bd8ba26",
+            "width": 1,
+            "inset": [
+              8,
+              8
+            ]
+          },
+          "selected": {
+            "underline": {
+              "colour": "#43b581",
+              "width": 2,
+              "offset": 2
+            }
+          },
+          "meta": {
+            "unread": "badge",
+            "voice": "voice · {n}"
+          },
+          "headers": {
+            "case": "upper",
+            "text": "{name}"
+          }
+        },
+        "member_rows": {
+          "height": 39,
+          "status": "dot",
+          "meta": {
+            "idle": "away",
+            "listening": "listening · {detail|name}",
+            "playing": "playing · {name}",
+            "max_width": 120
+          },
+          "headers": {
+            "text": "{role} — {n}"
+          }
+        }
+      },
+      "content": {
+        "avatars": {
+          "shape": {
+            "rounded": 10
+          },
+          "decorations": "keep",
+          "ring": {
+            "colour": "#43b581",
+            "width": 1.5
+          }
+        },
+        "names": {
+          "colours": "clamp",
+          "styles": "keep",
+          "nameplates": "tint"
+        },
+        "profiles": {
+          "themes": "theme",
+          "effects": "keep"
+        },
+        "embeds": "theme",
+        "activity": "theme"
+      }
+    }
+  },
+  "options": [
+    {
+      "id": "glass-blur",
+      "label": "Glass blur",
+      "description": "How strongly the wallpaper is softened beneath glass panes.",
+      "kind": "slider",
+      "min": 8,
+      "max": 32,
+      "step": 2,
+      "default": 22,
+      "paths": [
+        "art.glass.blur"
+      ]
+    },
+    {
+      "id": "glass-strength",
+      "label": "Glass opacity",
+      "description": "How much of each pane's tinted surface covers the blurred wallpaper.",
+      "kind": "slider",
+      "min": 0.35,
+      "max": 0.85,
+      "step": 0.05,
+      "default": 0.62,
+      "paths": [
+        "art.glass.opacity"
+      ]
+    },
+    {
+      "id": "wallpaper-softness",
+      "label": "Wallpaper softness",
+      "description": "Adds blur to the artwork behind the interface.",
+      "kind": "slider",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "default": 1,
+      "paths": [
+        "art.surfaces.window.0.blur"
+      ]
+    },
+    {
+      "id": "wallpaper-dim",
+      "label": "Wallpaper dim",
+      "description": "Darkens the wallpaper for comfortable text contrast.",
+      "kind": "slider",
+      "min": 0.1,
+      "max": 0.55,
+      "step": 0.05,
+      "default": 0.28,
+      "paths": [
+        "art.surfaces.window.0.dim"
+      ]
+    },
+    {
+      "id": "message-layout",
+      "label": "Message layout",
+      "description": "Switch between the classic timeline, soft chat bubbles and message cards.",
+      "kind": "choice",
+      "default": "flat",
+      "choices": [
+        {
+          "value": "flat",
+          "label": "Classic",
+          "set": {
+            "layout.messages": "flat"
+          }
+        },
+        {
+          "value": "bubbles",
+          "label": "Bubbles",
+          "set": {
+            "layout.messages": "bubbles"
+          }
+        },
+        {
+          "value": "cards",
+          "label": "Cards",
+          "set": {
+            "layout.messages": "cards"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rail-position",
+      "label": "Server rail",
+      "description": "Choose which side holds the server rail.",
+      "kind": "choice",
+      "default": "left",
+      "choices": [
+        {
+          "value": "left",
+          "label": "Left",
+          "set": {
+            "layout.rail": "left"
+          }
+        },
+        {
+          "value": "right",
+          "label": "Right",
+          "set": {
+            "layout.rail": "right"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ambient-dust",
+      "label": "Ambient particles",
+      "description": "Small floating specks, with reduced motion and performance limits respected.",
+      "kind": "toggle",
+      "default": true,
+      "on": {
+        "art.particles": [
+          {
+            "preset": "dust",
+            "on": "ambient",
+            "colours": [
+              "#a9f5d2",
+              "#e8fff5",
+              "#f2c6df"
+            ],
+            "count": 9,
+            "rate": 0.55,
+            "size": 3,
+            "life": 6800,
+            "z": "over"
+          },
+          {
+            "preset": "sparkles",
+            "on": "message.sent",
+            "colours": [
+              "#43b581",
+              "#dffff0"
+            ],
+            "count": 8,
+            "from": "composer",
+            "z": "under"
+          }
+        ]
+      },
+      "off": {
+        "art.particles": []
+      }
+    }
+  ]
+}
